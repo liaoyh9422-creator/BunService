@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BunService</string>
+    <string name="service_channel_name">MCP 服务</string>
+    <string name="service_channel_desc">MCP 服务器前台服务</string>
+    <string name="service_notification_title">BunService</string>
+    <string name="service_notification_text">MCP 服务器运行中</string>
+</resources>

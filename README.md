@@ -55,4 +55,8 @@ app/build/outputs/apk/debug/
 
 ## 贡献
 
+<<<<<<< HEAD
 欢迎提交 Issue 和 Pull Request。提交代码前请确保项目能够正常构建，并避免提交密钥、令牌、签名文件、构建产物或本地配置。
+=======
+欢迎提交 Issue 和 Pull Request。提交代码前请确保项目能够正常构建，并避免提交密钥、令牌、签名文件、构建产物或本地配置。
+>>>>>>> 3974978 (feat: initial BunService source release)

@@ -55,4 +55,8 @@ BunService is in early development. APIs, tool parameters, and the user interfac
 
 ## Contributing
 
+<<<<<<< HEAD
 Issues and pull requests are welcome. Before submitting code, verify that the project builds and do not commit secrets, tokens, signing files, build outputs, or local configuration.
+=======
+Issues and pull requests are welcome. Before submitting code, verify that the project builds and do not commit secrets, tokens, signing files, build outputs, or local configuration.
+>>>>>>> 3974978 (feat: initial BunService source release)

@@ -43,4 +43,8 @@ Thumbs.db
 # Logs and temporary files
 *.log
 *.tmp
+<<<<<<< HEAD
 *.bak
+=======
+*.bak
+>>>>>>> 3974978 (feat: initial BunService source release)
