@@ -1,0 +1,34 @@
+name: Import BunService project
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-project:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download and extract project snapshot
+        run: |
+          curl --fail --location --retry 3 \
+            'https://tmpfiles.org/dl/wVwzSY2K8Ykc/bunservice-source.zip' \
+            --output /tmp/bunservice-source.zip
+          rm -rf /tmp/bunservice-source
+          mkdir -p /tmp/bunservice-source
+          unzip -q /tmp/bunservice-source.zip -d /tmp/bunservice-source
+          cp -a /tmp/bunservice-source/.bunservice-publish/. ./
+          rm -f .github/workflows/import-project.yml
+
+      - name: Commit project source
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'feat: publish BunService project source'
+          git push origin main
